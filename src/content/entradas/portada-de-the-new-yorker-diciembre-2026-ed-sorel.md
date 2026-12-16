@@ -7,4 +7,4 @@ tema:
 portada: /imagenes/portada-de-the-new-yorker-diciembre-2026-ed-sorel.png
 ---
 
-
+Portada de The New Yorker, diciembre 2026, Ed Sorel.
