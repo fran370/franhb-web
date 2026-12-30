@@ -19,7 +19,7 @@ Esta especialización dependía de bajar dramáticamente los costes de acceso al
 
 Además de ese acceso a conocimiento codificado, también era necesario (2) el conocimiento tácito. Escuchar al otro, hablar del tema. Eso requería espacios y personas dispuestas a juntarse. En esta época crecieron exponencialmente los espacios formales (royal societies) e informales (el bar de toda la vida).
 
-Aquí, las reflexiones. El fin del homocentrismo intelectual con el descubrimiento del planeta IA (analogía de Terrence Tao), ¿nos hace irrelevantes en el crecimiento del conocimiento? ¿O nos salva considerando que la tecnología nos ha aislado y ya hace años que el conocimiento tácito está en decandencia? Si no estás de acuerdo con esta decadencia, es que no te has dado cuenta de que X es una burbuja. La sociedad está más aislada desde Internet+social media+smartphone. Por otro lado, en relación con el conocimiento codificado, podríamos dar por hecho que la mejora es evidente. Pero, ¿sabemos acceder al conocimiento disponible o necesitamos una nueva alfabetización?
+**Aquí, las reflexiones. El fin del homocentrismo intelectual con el descubrimiento del planeta IA (analogía de Terrence Tao), ¿nos hace irrelevantes en el crecimiento del conocimiento? ¿O nos salva considerando que la tecnología nos ha aislado y ya hace años que el conocimiento tácito está en decandencia? Si no estás de acuerdo con esta decadencia, es que no te has dado cuenta de que X es una burbuja. La sociedad está más aislada desde Internet+social media+smartphone. Por otro lado, en relación con el conocimiento codificado, podríamos dar por hecho que la mejora es evidente. Pero, ¿sabemos acceder al conocimiento disponible o necesitamos una nueva alfabetización?**
 
 —
 
